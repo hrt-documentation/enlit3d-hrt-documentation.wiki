@@ -69,3 +69,36 @@ Two Futa/Male Attackers sharing one girls mouth+pussy
     }
 }
 ```
+
+One Attacker (ALL possible attributes)
+```json
+{
+    "dogbend": {
+        "moveData": {
+            "targetPart": "ass|breast|mouth|penis|pussy|stomach" (pick one)
+            "usingPart": "penis",
+            "category": "lewd|humil", (lewd increases arrousal, humil lowers health)
+            "name": "dogbend",
+            "disabled": true|false (remove the move from the game)
+        },
+        "victim": {
+            "animId": "hm_dogbend_victim",
+            "animDuration": 1.5,  (play rate, 1.5 is 1.5x speed
+            "yOffsetAdjustBones": [
+                "waist",
+                "stomach"
+            ]
+        },
+        "attacker": {
+            "animId": "hm_dogbend",
+            "animDuration": 1.5,
+            "reqFlags": ["IS_MOD_CHAR", "IS_BOSS"] (optional limitation to certain unit_data tags, i.e. 4 legged animations won't work nicely with humans and hovering units shouldnt be able to fuck with feet)
+        },
+        "sounds": [
+            {
+                "t": 0.5,
+                "soundId": "juice_splash"
+            }
+        ]
+}
+```
