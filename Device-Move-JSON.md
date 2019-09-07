@@ -25,7 +25,7 @@ One Device (all properties)
     "sybian_vibe": {
         "moveData": {
             "category": "lewd|humil", (lewd increases arrousal, humil lowers health)
-            "usingPart": ["device","mouth"], (can also give an array)
+            "usingPart": "device",
             "targetPart": "ass|breast|mouth|penis|pussy|stomach" (pick one)
             "disabled": true|false (remove the move from the game)
         },
