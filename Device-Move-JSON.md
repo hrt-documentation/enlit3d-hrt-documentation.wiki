@@ -53,3 +53,38 @@ One Device (all properties)
     }
 }
 ```
+
+
+"pillory_stuffing": {
+		"moveData": {
+			"category": "lewd",
+			"usingPart": ["device", "penis"],  (The attacker is required to have both device and penis)
+			"targetPart": "mouth",
+			"requireDevice": "pillory"
+		},
+		"victim": {
+			"animId": "pillory_stuffing_victim",
+			"animDuration": 0.7,
+			"ikChains": {
+				"leftHand": {
+					"targetSkeleton": "device",
+					"targetBone": "hand_L"
+				},
+				"rightHand": {
+					"targetSkeleton": "device",
+					"targetBone": "hand_R"
+				},
+				"leftLeg": {
+					"disabled": true
+				},
+				"rightLeg": {
+					"disabled": true
+				}
+			}
+		},
+		"attacker": {
+			"animId": "pillory_stuffing",
+			"animDuration": 0.7,
+			"targetPart": "mouth",
+		}
+	},
